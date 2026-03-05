@@ -1,0 +1,10 @@
+{
+  "name": "@nishant625/auth-node",
+  "version": "0.1.0",
+  "description": "Express middleware for easy-auth JWT/JWKS verification",
+  "main": "src/index.js",
+  "files": ["src"],
+  "dependencies": {
+    "jsonwebtoken": "^9.0.0"
+  }
+}
